@@ -1,4 +1,4 @@
-Machine Leaning Introduction
+Machine Learning Introduction
 ============================
 High level Steps to build and using your Model are
 
